@@ -1,0 +1,8 @@
+{
+  "description": "Notion workspace access via the official hosted MCP server: conversational read and update of pages, and querying databases.",
+  "transport": "http",
+  "url": "https://mcp.notion.com/mcp",
+  "auth": "oauth",
+  "notes": "OAuth per user. After installing this card, run /mcp in Claude Code or `codex mcp login notion` to authenticate. Use this MCP for conversational page and database read/update; use the notion-cli skill (`ntn`) for the raw API, file uploads, and workers. See the notion-authoring skill before writing into shared pages.",
+  "optional": false
+}

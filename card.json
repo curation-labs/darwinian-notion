@@ -1,0 +1,31 @@
+{
+  "name": "@darwinian/notion",
+  "version": "1.0.0",
+  "description": "Comprehensive Notion specialist. Full ntn CLI access (raw API, pages, databases, file uploads, workers) and an authoring layer for well-structured pages, safe edits, database queries, and disciplined writing, plus workflow skills for research write-ups, knowledge-base capture, spec-to-implementation tracking, and meeting prep.",
+  "skills": {
+    "include": [
+      "notion-cli",
+      "notion-authoring",
+      "notion-research-documentation",
+      "notion-knowledge-capture",
+      "notion-spec-to-implementation",
+      "notion-meeting-intelligence"
+    ]
+  },
+  "servers": {
+    "notion": {
+      "description": "Notion workspace access via the official hosted MCP server: conversational read and update of pages, and querying databases.",
+      "transport": "http",
+      "url": "https://mcp.notion.com/mcp",
+      "auth": "oauth",
+      "notes": "OAuth per user. After installing this card, run /mcp in Claude Code or `codex mcp login notion` to authenticate. Use this MCP for conversational page and database read/update; use the notion-cli skill (`ntn`) for the raw API, file uploads, and workers. See the notion-authoring skill before writing into shared pages.",
+      "optional": false
+    }
+  },
+  "license": "Apache-2.0",
+  "harness": {
+    "minVersion": "0.9.0"
+  },
+  "stability": "experimental",
+  "lastValidatedWith": "0.9.0"
+}
